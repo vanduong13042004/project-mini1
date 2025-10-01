@@ -3,6 +3,9 @@
 .header {
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
     background-color: var(--color-bg-1);
+    position: fixed;
+    width: 100%;
+      z-index: 100;
 }
 
 .header .inner-wrap {
@@ -123,6 +126,7 @@ body {
 
 /* end header */
 /* section-one */
+
 .section-one {
     background-image: url(../assets/images/background1.jpg);
     padding: 150px 0;
